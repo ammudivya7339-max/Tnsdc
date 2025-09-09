@@ -1,0 +1,141 @@
+/* Reset basic styles */
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+/* Body styles */
+
+body {
+
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+    background-color: #f4f8fb;
+
+    color: #333;
+
+    line-height: 1.6;
+
+    padding-bottom: 40px;
+
+}
+
+/* Header styles */
+
+header {
+
+    background-color: #2E8B57;
+
+    color: white;
+
+    padding: 40px 20px;
+
+    text-align: center;
+
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+
+}
+
+header h1 {
+
+    font-size: 2.8em;
+
+    margin-bottom: 10px;
+
+}
+
+header p {
+
+    font-size: 1.2em;
+
+    opacity: 0.9;
+
+}
+
+/* Section styles */
+
+section {
+
+    max-width: 900px;
+
+    background: white;
+
+    margin: 30px auto;
+
+    padding: 30px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+
+}
+
+h2 {
+
+    color: #2E8B57;
+
+    font-size: 1.8em;
+
+    margin-bottom: 15px;
+
+    border-bottom: 2px solid #2E8B57;
+
+    padding-bottom: 5px;
+
+}
+
+/* List styling */
+
+ul {
+
+    padding-left: 20px;
+
+}
+
+ul li {
+
+    margin-bottom: 8px;
+
+}
+
+/* Links */
+
+a {
+
+    color: #2E8B57;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+}
+
+a:hover {
+
+    text-decoration: underline;
+
+}
+
+/* Footer */
+
+footer {
+
+    text-align: center;
+
+    padding: 20px;
+
+    background-color: #e0e0e0;
+
+    color: #555;
+
+    font-size: 0.9em;
+
+    margin-top: 30px;
+
+}
